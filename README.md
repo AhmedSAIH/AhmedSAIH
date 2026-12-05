@@ -115,21 +115,23 @@ const ahmed = {
 
 ## 📊 GitHub Analytics
 
+<!-- These cards are generated inside this repo by .github/workflows/profile-cards.yml -->
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Swadah2025&show_icons=true&theme=radical&hide_border=true&border_radius=16&include_all_commits=true&count_private=true&bg_color=30,0D1117,1A1F2C&title_color=FF6B8B&icon_color=61DAFB&text_color=E6EDF3" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swadah2025&layout=compact&theme=radical&hide_border=true&border_radius=16&langs_count=8&bg_color=30,0D1117,1A1F2C&title_color=FF6B8B&text_color=E6EDF3" alt="Top Languages"/>
+  <img width="100%" src="./profile-summary-card-output/radical/0-profile-details.svg" alt="Profile details & contributions"/>
+</p>
+
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/radical/3-stats.svg" alt="GitHub stats"/>
+  <img width="49%" src="./profile-summary-card-output/radical/4-productive-time.svg" alt="Productive time"/>
+</p>
+
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/radical/1-repos-per-language.svg" alt="Repos per language"/>
+  <img width="49%" src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most commit language"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Swadah2025&theme=radical&hide_border=true&border_radius=16&background=0D1117&ring=FF6B8B&fire=FF6B8B&currStreakLabel=FF6B8B&sideLabels=61DAFB&dates=8B949E" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Swadah2025&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="Trophies"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Swadah2025&bg_color=0D1117&color=E6EDF3&line=FF6B8B&point=61DAFB&area=true&area_color=6A67CE&hide_border=true&radius=16" alt="Activity Graph"/>
 </p>
 
 <!-- ============================== SNAKE ============================== -->
@@ -182,15 +184,31 @@ flowchart LR
 <!-- ============================== FEATURED PROJECTS ============================== -->
 ## 🚀 Featured Projects
 
-<!-- Replace REPO_NAME_1 / REPO_NAME_2 with your real repository names -->
-<p align="center">
-  <a href="https://github.com/Swadah2025/REPO_NAME_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Swadah2025&repo=REPO_NAME_1&theme=radical&hide_border=true&border_radius=16" alt="Project 1"/>
-  </a>
-  <a href="https://github.com/Swadah2025/REPO_NAME_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Swadah2025&repo=REPO_NAME_2&theme=radical&hide_border=true&border_radius=16" alt="Project 2"/>
-  </a>
-</p>
+<!-- Replace REPO_NAME_1 / REPO_NAME_2 and the descriptions with your real projects -->
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+### [🌟 REPO_NAME_1](https://github.com/Swadah2025/REPO_NAME_1)
+Short description of what this project does.
+
+<img src="https://img.shields.io/github/stars/Swadah2025/REPO_NAME_1?style=flat-square&color=FF6B8B&logo=github"/>
+<img src="https://img.shields.io/github/forks/Swadah2025/REPO_NAME_1?style=flat-square&color=61DAFB"/>
+<img src="https://img.shields.io/github/languages/top/Swadah2025/REPO_NAME_1?style=flat-square&color=6A67CE"/>
+
+</td>
+<td align="center" width="50%">
+
+### [🚀 REPO_NAME_2](https://github.com/Swadah2025/REPO_NAME_2)
+Short description of what this project does.
+
+<img src="https://img.shields.io/github/stars/Swadah2025/REPO_NAME_2?style=flat-square&color=FF6B8B&logo=github"/>
+<img src="https://img.shields.io/github/forks/Swadah2025/REPO_NAME_2?style=flat-square&color=61DAFB"/>
+<img src="https://img.shields.io/github/languages/top/Swadah2025/REPO_NAME_2?style=flat-square&color=6A67CE"/>
+
+</td>
+</tr>
+</table>
 
 <!-- ============================== CONTACT ============================== -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B8B,100:61DAFB&height=3&section=header" width="100%"/>
